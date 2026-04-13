@@ -1,0 +1,8 @@
+torch
+fastai
+streamlit
+albumentations
+jupyter
+matplotlib
+numpy
+pandas
